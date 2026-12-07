@@ -1,0 +1,10 @@
+Test: Traditional firewall ICMP control
+Source: Branch A (10.2.0.10)
+Destination: Branch B (10.3.0.10)
+Protocol: ICMP
+Result: PERMITTED
+Packets transmitted: 4
+Packets received: 4
+Packet loss: 0%
+Average RTT: 4.056 ms
+Firewall DROP counter after test: 3 packets, 180 bytes (unchanged)

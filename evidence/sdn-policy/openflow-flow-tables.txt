@@ -1,0 +1,20 @@
+OFPST_FLOW reply (OF1.3) (xid=0x2):
+ cookie=0x0, duration=1505.222s, table=0, n_packets=13, n_bytes=1050, priority=1,in_port=1,dl_src=46:67:b5:03:fb:95,dl_dst=8e:6a:25:59:dd:fa actions=output:2
+ cookie=0x0, duration=1505.200s, table=0, n_packets=12, n_bytes=952, priority=1,in_port=2,dl_src=8e:6a:25:59:dd:fa,dl_dst=46:67:b5:03:fb:95 actions=output:1
+ cookie=0x0, duration=5942.037s, table=0, n_packets=26, n_bytes=1832, priority=0 actions=CONTROLLER:65535
+OFPST_FLOW reply (OF1.3) (xid=0x2):
+ cookie=0x0, duration=1324.273s, table=0, n_packets=14, n_bytes=1092, priority=1,in_port=2,dl_src=8e:67:84:bb:b5:f8,dl_dst=7a:3e:31:c6:eb:cb actions=output:1
+ cookie=0x0, duration=1324.257s, table=0, n_packets=13, n_bytes=994, priority=1,in_port=1,dl_src=7a:3e:31:c6:eb:cb,dl_dst=8e:67:84:bb:b5:f8 actions=output:2
+ cookie=0x0, duration=6009.515s, table=0, n_packets=23, n_bytes=1582, priority=0 actions=CONTROLLER:65535
+OFPST_FLOW reply (OF1.3) (xid=0x2):
+ cookie=0x0, duration=1308.297s, table=0, n_packets=13, n_bytes=1050, priority=1,in_port=2,dl_src=42:b5:18:31:2b:3a,dl_dst=8a:72:33:72:e4:1b actions=output:1
+ cookie=0x0, duration=1308.281s, table=0, n_packets=12, n_bytes=952, priority=1,in_port=1,dl_src=8a:72:33:72:e4:1b,dl_dst=42:b5:18:31:2b:3a actions=output:2
+ cookie=0x0, duration=6034.319s, table=0, n_packets=24, n_bytes=1672, priority=0 actions=CONTROLLER:65535
+OFPST_FLOW reply (OF1.3) (xid=0x2):
+ cookie=0x0, duration=1527.357s, table=0, n_packets=19, n_bytes=1470, priority=1,in_port=1,dl_src=62:f9:b5:f5:4c:3d,dl_dst=3e:be:ae:27:5f:76 actions=output:2
+ cookie=0x0, duration=1527.339s, table=0, n_packets=18, n_bytes=1372, priority=1,in_port=2,dl_src=3e:be:ae:27:5f:76,dl_dst=62:f9:b5:f5:4c:3d actions=output:1
+ cookie=0x0, duration=6045.782s, table=0, n_packets=23, n_bytes=1582, priority=0 actions=CONTROLLER:65535
+OFPST_FLOW reply (OF1.3) (xid=0x2):
+ cookie=0x0, duration=1489.953s, table=0, n_packets=17, n_bytes=1386, priority=1,in_port=1,dl_src=b6:5f:e2:90:7a:71,dl_dst=92:e8:36:17:23:6e actions=output:2
+ cookie=0x0, duration=1489.933s, table=0, n_packets=16, n_bytes=1288, priority=1,in_port=2,dl_src=92:e8:36:17:23:6e,dl_dst=b6:5f:e2:90:7a:71 actions=output:1
+ cookie=0x0, duration=6053.313s, table=0, n_packets=26, n_bytes=1832, priority=0 actions=CONTROLLER:65535

@@ -1,0 +1,10 @@
+Date: 2026-11-12
+Test: Branch A (10.2.0.10) to Branch B (10.3.0.10)
+Protocol: HTTP over TCP port 80
+Client result: Connection timed out
+Switch: s_wan_a
+OpenFlow result: Priority-100 drop rule matched 3 packets (222 bytes)
+Control test: ICMP connectivity previously succeeded with 0% packet loss
+Repeat control test: ICMP from Branch A to Branch B
+Result: 4 packets transmitted, 4 received, 0% packet loss
+Average RTT: 0.253 ms

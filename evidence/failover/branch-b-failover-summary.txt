@@ -1,0 +1,39 @@
+BRANCH B WAN FAILOVER EXPERIMENT
+Date: 24 November 2026
+Topology: Simulated SME hub-and-spoke WAN
+Test direction: Branch B PC (10.3.0.10) to Branch A PC (10.2.0.10)
+
+1. PRIMARY WAN BASELINE
+Primary route: 10.2.0.0/24 via 10.10.2.1, interface branch_b-eth1, metric 100
+Backup route: 10.2.0.0/24 via 10.10.4.1, interface branch_b-eth2, metric 200
+Ping: 10 transmitted, 10 received, 0% packet loss
+Average RTT: 3.368 ms
+Minimum RTT: 0.096 ms
+Maximum RTT: 31.443 ms
+
+2. PRIMARY WAN FAILURE AND BACKUP OPERATION
+Failure simulation: Primary WAN links disabled at both Branch B and HQ.
+Commands: link branch_b s_wan_b down; link hq s_wan_b down
+Selected route: 10.2.0.10 via 10.10.4.1, interface branch_b-eth2
+Ping: 10 transmitted, 10 received, 0% packet loss
+Average RTT: 0.982 ms
+Minimum RTT: 0.076 ms
+Maximum RTT: 8.207 ms
+
+3. PRIMARY WAN RESTORATION
+Primary WAN links were brought back up at both ends.
+The primary routes did not automatically return. Primary routes were manually re-added with metric 100.
+Selected route after restoration: 10.2.0.10 via 10.10.2.1, interface branch_b-eth1
+Ping: 10 transmitted, 10 received, 0% packet loss
+Average RTT: 0.573 ms
+Minimum RTT: 0.103 ms
+Maximum RTT: 4.243 ms
+
+4. INTERPRETATION AND LIMITATIONS
+The experiment demonstrated connectivity through the backup WAN path while both ends of the primary path were disabled. Connectivity was also verified after primary-route restoration.
+
+Route selection and failover were handled by Linux static routes and route metrics, not by the OS-Ken SDN controller. Manual route reinstallation was required to restore primary-path preference after link recovery. Therefore, automatic failback was not demonstrated.
+
+The measurements are based on ten ICMP packets per phase. They demonstrate connectivity and packet loss for these test runs, not statistically robust latency performance. No failover convergence time was measured.
+
+The experiment was conducted in a simulated Mininet environment and should not be interpreted as evidence of production WAN performance.

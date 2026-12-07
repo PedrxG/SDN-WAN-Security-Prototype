@@ -1,0 +1,8 @@
+Test: Traditional firewall HTTP blocking
+Source: Branch A (10.2.0.10)
+Destination: Branch B (10.3.0.10)
+Protocol: TCP port 80
+Result: BLOCKED
+Client output: URLError - connection timed out
+Firewall: HQ iptables FORWARD DROP rule
+Packet counter: 3 packets, 180 bytes

@@ -1,0 +1,9 @@
+10.1.0.0/24 dev hq-eth0 proto kernel scope link src 10.1.0.1 
+10.2.0.0/24 via 10.10.1.2 dev hq-eth1 metric 100 
+10.2.0.0/24 via 10.10.3.2 dev hq-eth3 metric 200 
+10.3.0.0/24 via 10.10.2.2 dev hq-eth2 metric 100 
+10.3.0.0/24 via 10.10.4.2 dev hq-eth4 metric 200 
+10.10.1.0/30 dev hq-eth1 proto kernel scope link src 10.10.1.1 
+10.10.2.0/30 dev hq-eth2 proto kernel scope link src 10.10.2.1 
+10.10.3.0/30 dev hq-eth3 proto kernel scope link src 10.10.3.1 
+10.10.4.0/30 dev hq-eth4 proto kernel scope link src 10.10.4.1 

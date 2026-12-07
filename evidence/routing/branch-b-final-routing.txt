@@ -1,0 +1,7 @@
+10.1.0.0/24 via 10.10.2.1 dev branch_b-eth1 metric 100 
+10.1.0.0/24 via 10.10.4.1 dev branch_b-eth2 metric 200 
+10.2.0.0/24 via 10.10.2.1 dev branch_b-eth1 metric 100 
+10.2.0.0/24 via 10.10.4.1 dev branch_b-eth2 metric 200 
+10.3.0.0/24 dev branch_b-eth0 proto kernel scope link src 10.3.0.1 
+10.10.2.0/30 dev branch_b-eth1 proto kernel scope link src 10.10.2.2 
+10.10.4.0/30 dev branch_b-eth2 proto kernel scope link src 10.10.4.2 

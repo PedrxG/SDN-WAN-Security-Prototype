@@ -1,0 +1,22 @@
+hq sysctl -w net.ipv4.ip_forward=1
+branch_a sysctl -w net.ipv4.ip_forward=1
+branch_b sysctl -w net.ipv4.ip_forward=1
+
+hq ip addr add 10.1.0.1/24 dev hq-eth0
+branch_a ip addr add 10.2.0.1/24 dev branch_a-eth0
+branch_b ip addr add 10.3.0.1/24 dev branch_b-eth0
+
+hq ip route add 10.2.0.0/24 via 10.10.1.2 metric 100
+hq ip route add 10.2.0.0/24 via 10.10.3.2 metric 200
+hq ip route add 10.3.0.0/24 via 10.10.2.2 metric 100
+hq ip route add 10.3.0.0/24 via 10.10.4.2 metric 200
+
+branch_a ip route add 10.1.0.0/24 via 10.10.1.1 metric 100
+branch_a ip route add 10.1.0.0/24 via 10.10.3.1 metric 200
+branch_a ip route add 10.3.0.0/24 via 10.10.1.1 metric 100
+branch_a ip route add 10.3.0.0/24 via 10.10.3.1 metric 200
+
+branch_b ip route add 10.1.0.0/24 via 10.10.2.1 metric 100
+branch_b ip route add 10.1.0.0/24 via 10.10.4.1 metric 200
+branch_b ip route add 10.2.0.0/24 via 10.10.2.1 metric 100
+branch_b ip route add 10.2.0.0/24 via 10.10.4.1 metric 200

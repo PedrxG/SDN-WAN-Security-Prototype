@@ -230,6 +230,12 @@ For full step-by-step instructions—including failover testing and timing colle
 
 ---
 
+## Full Dissertation
+
+The complete BSc dissertation documenting the literature review, experimental methodology, statistical evaluation, and SME recommendations is available in [`report/final-project-report.pdf`](report/final-project-report.pdf).
+
+---
+
 ## Author
 
 **Pedro Gaetjens Molongua**  

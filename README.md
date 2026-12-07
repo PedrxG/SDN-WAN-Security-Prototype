@@ -227,3 +227,16 @@ For full step-by-step instructions—including failover testing and timing colle
 * **Asymmetric Measurement Boundaries:** OpenFlow barrier acknowledgement timing and OS-level `subprocess` `iptables` execution measure fundamentally different software paths.
 * **Manual Failback:** Failover relied on Linux static route metrics, and restoring the primary WAN path after link recovery required manual route reinstallation rather than automated controller-driven link monitoring.
 * **No Throughput or Administrative Effort Metrics:** Stress-testing under high traffic loads and quantitative measurement of operator configuration time were outside the project's scope.
+
+---
+
+## Author
+
+**Pedro Gaetjens Molongua**  
+BSc Applied Computing Student  
+Networking & Cybersecurity Enthusiast
+
+[GitHub](https://github.com/PedrxG) · [LinkedIn](https://www.linkedin.com/in/pedro-g-a81978214)
+
+**Technical Interests:**  
+Network Infrastructure · Cybersecurity · IT Support · SDN · Network Security
